@@ -1,0 +1,7 @@
+py --version
+
+py -m venv .venv 
+.\.venv\Scripts\Activate.ps1
+py -m pip install --upgrade pip
+py -m pip install pandas numpy scikit-learn streamlit pymupdf matplotlib
+py -m pip list
